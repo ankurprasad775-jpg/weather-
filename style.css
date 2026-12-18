@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #dceefb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 18px 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 420px;
+}
+
+form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #243b53;
+  white-space: nowrap;
+}
+
+#Uinput {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 14px;
+  border: 1px solid #bcccdc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+#submit {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #1992d4;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: #127fbf;
+}
+
+#output {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#cityName {
+  font-size: 24px;
+  color: #102a43;
+}
+
+#temprature {
+  font-size: 36px;
+  font-weight: bold;
+  color: #1992d4;
+}
+
+#weatherCondition,
+#humidity,
+#wind {
+  font-size: 15px;
+  color: #486581;
+}
